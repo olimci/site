@@ -9,7 +9,7 @@ featured = true
 
 [params]
 seo_description = "An experimental distributed object store carried in gratuitous ARP packets, with a compact protocol for discovering, fragmenting, and sending data."
-related = ["/posts/sandalphon/", "/posts/skeleton/"]
+related = ["/posts/skeleton/"]
 
 [[params.links]]
 text = "Source on GitHub"

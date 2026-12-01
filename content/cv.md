@@ -53,14 +53,6 @@ include = false
 
 # Selected Projects
 
-## Sandalphon, Encrypted Mesh Routing Protocol
-
-[Blog post](/posts/sandalphon) [GitHub](https://github.com/olimci/sandalphon)
-
-- Built a working mesh networking protocol from scratch in Rust, based loosely on SCION and MPLS.
-- Designed and implemented encrypted peer communication, route selection, and packet forwarding across changing network topologies.
-- Explored how distributed routing can remain reliable when parts of the network are unreliable or malicious.
-
 ## Go Machine Learning Framework
 
 [Blog post](/posts/autograd) [GitHub](https://github.com/olimci/autograd)
